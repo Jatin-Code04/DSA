@@ -2,19 +2,13 @@ import java.util.*;
 
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
-
-        List<List<Integer>> ans = new ArrayList<>();
-
+List<List<Integer>> ans = new ArrayList<>();
         Arrays.sort(nums);
-
         int n = nums.length;
-
         for (int i = 0; i < n - 2; i++) {
-
             if (i > 0 && nums[i] == nums[i - 1])
                 continue;
-
-            int left = i + 1;
+   int left = i + 1;
             int right = n - 1;
 
             while (left < right) {
@@ -22,8 +16,7 @@ class Solution {
                 int sum = nums[i] + nums[left] + nums[right];
 
                 if (sum == 0) {
-
-                    ans.add(Arrays.asList(nums[i], nums[left], nums[right]));
+  ans.add(Arrays.asList(nums[i], nums[left], nums[right]));
 
                     left++;
                     right--;
@@ -39,11 +32,8 @@ class Solution {
                     left++;
                 } 
                 else {
-                    right--;
-                }
-            }
-        }
+                    right--;   }
+            }}
 
         return ans;
-    }
-}
+    }}
